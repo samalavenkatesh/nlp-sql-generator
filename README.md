@@ -1,7 +1,7 @@
 # 📝 Natural Language to SQL Query Generator
 
 ## 📌 Overview
-This project converts **plain English questions** into **SQL queries** using **LangChain + LLMs** and executes them on a sample SQLite database.  
+This project converts **plain English questions** into **SQL queries** using **LangChain + LLMs** and executes them on a sample MYSQL database.  
 It helps non-technical users interact with data without writing SQL.
 
 ## 🚀 Features

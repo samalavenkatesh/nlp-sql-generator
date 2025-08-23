@@ -6,7 +6,7 @@ It helps non-technical users interact with data without writing SQL.
 
 ## 🚀 Features
 - Natural Language → SQL query conversion
-- Executes queries on SQLite DB
+- Executes queries on MYSQL
 - Interactive **Streamlit UI**
 - Built with **Python, LangChain, Ollama**
 

@@ -1,4 +1,5 @@
 streamlit
 langchain
 ollama
-sqlite3
+pandas
+pymysql
